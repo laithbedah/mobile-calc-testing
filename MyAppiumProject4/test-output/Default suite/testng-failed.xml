@@ -3,17 +3,32 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tests.DivisionTest">
+      <class name="tests.AdditionTest">
         <methods>
-          <include name="tearDown"/>
-          <include name="divideZeroByNegativeNumber"/>
-          <include name="divisionOfOnePositvieByOtherNegativeInteger"/>
+          <include name="positivePlusNegative"/>
+          <include name="smallDecimalAddition"/>
+          <include name="multipleOperators"/>
+          <include name="integerPlusFloat"/>
+          <include name="operatorFirst"/>
+          <include name="negativePlusPositive"/>
           <include name="setup"/>
+          <include name="positivePlusZero"/>
+          <include name="negativePlusZero"/>
+          <include name="addTwoNegativeIntegers"/>
+          <include name="twoDecimalNumbers"/>
+          <include name="operatorWithEmptyInput"/>
           <include name="resetApp"/>
-          <include name="divisionOfTwoNegativeIntegers"/>
-          <include name="divideNegativeByZero"/>
+          <include name="addTwoPositiveIntegers"/>
+          <include name="tearDown"/>
+          <include name="decimalPlusZero"/>
+          <include name="floatPlusInteger"/>
+          <include name="largeNumberAddition"/>
+          <include name="zeroPlusPositive"/>
+          <include name="zeroPlusNegative"/>
+          <include name="multipleAdditionOperations"/>
+          <include name="zeroPlusZero"/>
         </methods>
-      </class> <!-- tests.DivisionTest -->
+      </class> <!-- tests.AdditionTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
